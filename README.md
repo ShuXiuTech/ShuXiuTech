@@ -13,7 +13,7 @@ All-in-one browser screen recorder and beautifier. Record, polish, and export pr
 [Try SceneFinch free](https://shuxiutech.com/scenefinch/) ·
 [Watch the demo](https://www.youtube.com/watch?v=_ocA5G1Edd4) ·
 [Chrome extension](https://chromewebstore.google.com/detail/mdbgfmhmbnkdcllmoeeibhfjobileamg) ·
-[Project showcase](https://github.com/shiweiwei2023/SceneFinch)
+[Project showcase](https://github.com/ShuXiuTech/SceneFinch)
 
 ## ShuXiu Visual Studio
 
@@ -24,7 +24,7 @@ code with commercial-use documentation.
 ![Industrial EMS dashboard](assets/shuxiu-ems.webp)
 
 [Live portfolio and pricing](https://shuxiu-studio.pages.dev/) ·
-[Service overview](https://github.com/shiweiwei2023/shuxiu-visual-studio) ·
+[Service overview](https://github.com/ShuXiuTech/shuxiu-visual-studio) ·
 [Request a project quote](mailto:smartboard@shuxiutech.com?subject=Dashboard%20project%20brief)
 
 ---
